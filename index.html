@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
@@ -52,4 +53,60 @@
 
     <script src="script.js"></script>
 </body>
+=======
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>数字孪生工厂监控平台</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- 工厂概览头部 -->
+        <header class="header">
+            <h1>数字孪生工厂监控平台</h1>
+            <div class="overview">
+                <div class="overview-item">
+                    <span class="label">总设备数</span>
+                    <span id="totalDevices" class="value">--</span>
+                </div>
+                <div class="overview-item">
+                    <span class="label">在线设备数</span>
+                    <span id="onlineDevices" class="value">--</span>
+                </div>
+                <div class="overview-item">
+                    <span class="label">今日生产进度</span>
+                    <span id="progress" class="value">--%</span>
+                </div>
+                <div class="overview-item">
+                    <span class="label">已完成产品</span>
+                    <span id="finishedProducts" class="value">--</span>/<span id="targetProducts">1000</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- 设备列表区域 -->
+        <section class="device-section">
+            <h2>设备实时状态监控</h2>
+            <table class="device-table">
+                <thead>
+                    <tr>
+                        <th>设备ID</th>
+                        <th>设备名称</th>
+                        <th>状态</th>
+                        <th>温度(℃)</th>
+                        <th>运行时长(分钟)</th>
+                    </tr>
+                </thead>
+                <tbody id="deviceTableBody">
+                    <!-- 设备数据会通过JS动态填充 -->
+                </tbody>
+            </table>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+>>>>>>> 36db714afbfba4fb3604dee92a0f21964990a189
 </html>
